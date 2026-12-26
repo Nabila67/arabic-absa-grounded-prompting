@@ -1,0 +1,10 @@
+{
+ "self_consistency_shots50_rep1": 4334,
+ "self_consistency_shots50_rep2": 13274,
+ "self_consistency_shots50_rep3": 14403,
+ "self_consistency_shots50_rep4": 16632,
+ "single_order_shots50_rep1": 7393,
+ "multi_view_grounded_shots50_rep1": 12504,
+ "single_order_shots50_rep2": 7657,
+ "multi_view_grounded_shots50_rep2": 2947
+}

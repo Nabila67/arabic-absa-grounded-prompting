@@ -1,0 +1,11 @@
+comparison,mean_diff,ci95,p,bonferroni_alpha,significant_uncorrected,significant_bonferroni
+Qwen 0-shot: self-consistency vs. single-order,0.0802,"(np.float64(0.0344), np.float64(0.139))",0.0,0.005,True,True
+Qwen 50-shot: self-consistency vs. single-order,0.0086,"(np.float64(-0.0413), np.float64(0.0589))",0.729,0.005,False,False
+Qwen 50-shot: multi-view vs. single-order,-0.0014,"(np.float64(-0.053), np.float64(0.047))",0.943,0.005,False,False
+AceGPT-v2 0-shot: self-consistency vs. single-order,-0.007,"(np.float64(-0.0838), np.float64(0.0715))",0.829,0.005,False,False
+AceGPT-v2 50-shot: multi-view vs. self-consistency,-0.039,"(np.float64(-0.1028), np.float64(0.0247))",0.232,0.005,False,False
+Fanar 0-shot: self-consistency vs. single-order,-0.0346,"(np.float64(-0.081), np.float64(0.0121))",0.142,0.005,False,False
+Fanar 50-shot: multi-view vs. single-order,-0.0102,"(np.float64(-0.0557), np.float64(0.0353))",0.676,0.005,False,False
+"AceGPT-v2 (self_consistency) vs. Qwen (single_order), best config, 50-shot",-0.0124,"(np.float64(-0.1074), np.float64(0.076))",0.79,0.005,False,False
+"Fanar (multi_view_grounded) vs. Qwen (single_order), best config, 50-shot",-0.0243,"(np.float64(-0.1207), np.float64(0.0672))",0.624,0.005,False,False
+"Fanar (multi_view_grounded) vs. AceGPT-v2 (self_consistency), best config, 50-shot",-0.012,"(np.float64(-0.1322), np.float64(0.0937))",0.883,0.005,False,False

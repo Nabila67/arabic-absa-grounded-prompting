@@ -1,0 +1,8 @@
+{
+ "generations": 7362,
+ "items": 14716,
+ "bad_category": 304,
+ "bad_json": 2,
+ "skipped_generations": 0,
+ "gpu": "NVIDIA A100-SXM4-80GB"
+}

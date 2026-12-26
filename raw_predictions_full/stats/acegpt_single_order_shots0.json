@@ -1,0 +1,9 @@
+{
+ "generations": 1227,
+ "bad_json": 118,
+ "items": 2514,
+ "no_list": 244,
+ "bad_category": 48,
+ "skipped_generations": 0,
+ "gpu": "NVIDIA L4"
+}

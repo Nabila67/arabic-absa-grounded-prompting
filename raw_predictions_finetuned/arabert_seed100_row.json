@@ -1,0 +1,1 @@
+{"model": "arabert", "seed": 100, "precision": 0.3899046104928458, "recall": 0.41357504215851604, "f1_exact": 0.4013911620294599, "n_terms": 2516, "ground_plain_nopunct": 0.9662162162162162, "dev_term_f1": 0.6009478672985783, "dev_cat_pol_acc": 0.8277227722772277, "gpu": "NVIDIA L4", "minutes": 7.9292361497879025}

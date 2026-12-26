@@ -1,0 +1,6 @@
+group,population,sampled,weight
+agree_both_false,695,30,23.17
+agree_both_true,5142,30,171.4
+disagree_camel_only,2220,115,19.3
+disagree_plain_only,5,5,1.0
+disagree_punct_only,603,20,30.15

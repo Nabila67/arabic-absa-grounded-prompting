@@ -1,0 +1,9 @@
+{
+ "generations": 6135,
+ "items": 14339,
+ "bad_category": 467,
+ "null_dropped": 1,
+ "no_list": 3,
+ "skipped_generations": 0,
+ "gpu": "NVIDIA A100-SXM4-40GB"
+}

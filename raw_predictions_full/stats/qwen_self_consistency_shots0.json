@@ -1,0 +1,9 @@
+{
+ "generations": 6135,
+ "items": 14243,
+ "bad_json": 5,
+ "bad_category": 636,
+ "bad_polarity": 4,
+ "null_dropped": 2,
+ "skipped_generations": 0
+}
