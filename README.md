@@ -4,6 +4,8 @@ Code, predictions and annotation material for the paper
 
 > Khodeir, N. A. *Grounding Verification for LLM Prompting in Arabic Aspect-Based Sentiment Analysis: A Morphology-Aware Evaluation.* Submitted to *Machine Learning with Applications* (under revision).
 
+Repository: https://github.com/Nabila67/arabic-absa-grounded-prompting
+
 Everything needed to reproduce the tables in the paper is here, except the model weights and the SemEval-2016 data, which are downloaded from their original sources by the notebooks.
 
 ## What the study does
@@ -28,10 +30,9 @@ notebooks/
   02_scoring.ipynb               # scoring, grounding rates, bootstrap CIs, strategy contrasts, filter ablation,
                                  #   negative control, NULL-included variant, form-type breakdown
   03_finetuned_baseline.ipynb    # AraBERT baseline and the per-configuration comparison
-predictions/
-  raw_predictions_full/          # <model>_<strategy>_shots<N>.json, one file per configuration (23); stats/ = generation statistics
-  raw_predictions_demo_resample/ # extra demonstration sets (rep1-rep4; Fanar, 50 shots)
-  raw_predictions_finetuned/     # AraBERT predictions, one file per seed (arabert_seed<N>.json)
+raw_predictions_full/          # <model>_<strategy>_shots<N>.json, one file per configuration (23); stats/ = generation statistics
+raw_predictions_demo_resample/ # extra demonstration sets (rep1-rep4; Fanar, 50 shots)
+raw_predictions_finetuned/     # AraBERT predictions, one file per seed (arabert_seed<N>.json)
 demonstrations/
   fewshot_10_examples.json       # the 10- and 50-shot demonstration sets used in the prompts
   fewshot_50_examples.json
